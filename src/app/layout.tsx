@@ -3,7 +3,7 @@ import './globals.css';
 import { Toaster } from '@/components/ui/toaster';
 
 export const metadata: Metadata = {
-  title: 'FeedbackFlow',
+  title: 'Feedback Form',
   description: 'A simple hackathon feedback form.',
 };
 

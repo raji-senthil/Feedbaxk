@@ -61,7 +61,7 @@ export default function FeedbackForm({ onSubmitSuccess }: FeedbackFormProps) {
   return (
     <Card className="w-full max-w-lg shadow-lg">
       <CardHeader>
-        <CardTitle className="text-3xl font-bold text-center text-primary">FeedbackFlow</CardTitle>
+        <CardTitle className="text-3xl font-bold text-center text-primary">Feedback Form</CardTitle>
         <CardDescription className="text-center">
           We'd love to hear your thoughts on the hackathon!
         </CardDescription>
